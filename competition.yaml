@@ -1,0 +1,9 @@
+slug: news-image-20261205
+title: Sum up 5 December's world news in one image
+bounty: https://make.fun/bounty/news-image-20261205
+reward_usd: 100
+entrypoint: main.py
+output: /output/entry.png
+image: entry.png
+image_size: 1024x1024
+stories: 46
